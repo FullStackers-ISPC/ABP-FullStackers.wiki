@@ -2,8 +2,6 @@
 
 Bienvenidos a la documentación oficial de nuestro proyecto integrador. En esta Wiki registraremos el progreso, las decisiones técnicas y los roles del equipo.
 
-# Novedades del Equipo - FullStackers
-**Se Crea la pagina "Novedades de equipo"**
 
 ### Integrantes
 | Apellido y Nombre | Usuario de GitHub | Rol inicial |
