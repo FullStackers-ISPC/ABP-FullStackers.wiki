@@ -1,42 +1,42 @@
 # 🚀 Proyecto ABP - FullStackers ISPC
 
-Bienvenidos a la documentación oficial de nuestro proyecto integrador. En esta Wiki registraremos el progreso, las decisiones técnicas y los roles del equipo.
+Bienvenidos a la documentación oficial de las novedades del equipo FullStackers. En esta Wiki registraremos el progreso, las reuniones y los roles del equipo.
 
+---
 
-### Integrantes
-| Apellido y Nombre | Usuario de GitHub | Rol inicial |
 ## 👥 Integrantes del Equipo
-* **Kevin Agustin Requelme** - [Rol:]
-* **Fausto Santino Fili** - [Rol:]
-* **Ignacio Moreira** - [Rol:]
-* **Rodrigo Mateo Chávez Chuffa** - [Rol:]
-* **Daniel Esteban González Lara** - [Rol:]
-* **Melisa Yohana Guzman** - [Rol:]
+
+| Apellido y Nombre | Usuario de GitHub | Rol |
+|---|---|---|
+| Kevin Agustin Requelme | @KevinRequelme | - |
+| Fausto Santino Fili | @FausFili | - |
+| Ignacio Moreira | @IgnacioMoreira21 | - |
+| Rodrigo Mateo Chávez Chuffa | @rodrichc | - |
+| Daniel Esteban González Lara | @dgel92 | - |
+| Melisa Yohana Guzman | @melisguzman-dotcom | - |
 
 ---
 
-## 🛠️ Stack Tecnológico
-Para el desarrollo de este proyecto, estamos utilizando:
-* **Frontend:** HTML - CSS - Angular (proximamente)
-* **Backend:** Node.js / Python (proximamente)
-* **Base de Datos:** 
-* **Infraestructura:**
+## 📅 Dinámica de Reuniones
+
+El equipo se reúne **todos los jueves a las 19:00 hs** de forma virtual por Discord. En cada encuentro se revisan los avances de la semana, se toman decisiones sobre el proyecto y se distribuyen las tareas para el siguiente período.
 
 ---
 
-## 📋 Objetivos del Proyecto
-1. Desarrollar una solución funcional para [Breve descripción del problema].
-2. Implementar buenas prácticas de desarrollo (GitFlow).
-3. Documentar procesos y despliegue.
+## 📋 Registro de Reuniones
 
+### Reunión - Jueves 7 de Mayo, 2026
+
+**Presentes:** Kevin, Fausto, Rodrigo, Melisa
+**Ausentes:** Daniel González Lara y Ignacio Moreira (ambos por motivos familiares)
+
+**Novedades:**
+- Ignacio, a pesar de no poder conectarse, dejó avanzado material sobre los Casos de Uso, lo que permitió adelantar trabajo al resto del equipo.
+- Se revisaron las correcciones y observaciones recibidas en la Evidencia de Aprendizaje 1.
+- Se comenzó a trabajar en las correcciones correspondientes.
+- Se organizaron y prepararon los materiales necesarios para la entrega de la **Evidencia de Aprendizaje 2**.
+- Se anuló la carpeta de **Frontend/evidencia01** y su contenido.
+- Acordamos trabajar siguiendo el contenido del material de estudio.
 ---
 
-## 📂 Organización de la Wiki
-Podés navegar por las secciones (crearemos estas páginas a medida que avancemos):
-1. **[Requerimientos](Requerimientos)**: Historias de usuario y alcance.
-2. **[Arquitectura](Arquitectura)**: Diagramas de base de datos y flujo.
-3. **[Guía de Instalación](Instalacion)**: Pasos para correr el proyecto localmente.
-4. **[Minutas de Reunión](Minutas)**: Resumen de lo charlado en cada Sprint.
-
----
-> **Última actualización:** 13 de Abril, 2026
+> **Última actualización:** 7 de Mayo, 2026
