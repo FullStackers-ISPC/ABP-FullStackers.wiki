@@ -11,7 +11,7 @@ Bienvenidos a la documentación oficial de las novedades del equipo FullStackers
 | Kevin Agustin Requelme | @KevinRequelme | - |
 | Fausto Santino Fili | @FausFili | - |
 | Ignacio Moreira | @IgnacioMoreira21 | - |
-| Rodrigo Mateo Chávez Chuffa | @rodrichc | - |
+| Rodrigo Mateo Chavez Cuffa | @rodrichc | - |
 | Daniel Esteban González Lara | @dgel92 | - |
 | Melisa Yohana Guzman | @melisguzman-dotcom | - |
 
