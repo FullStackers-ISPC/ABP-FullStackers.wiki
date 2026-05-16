@@ -1,5 +1,4 @@
-# 📦 EasyStock - Gestión de Inventario Interno
-### Proyecto Integrador | ABP | Módulo Full Stack I
+# Proyecto Integrador | ABP | Módulo Full Stack I
 
 Este espacio está destinado a la documentación del **Aprendizaje Basado en Proyectos (ABP)** para el módulo Full Stack I.
 
