@@ -45,4 +45,15 @@ El equipo se reúne **todos los jueves a las 19:00 hs** de forma virtual por Dis
 - Se anuló la carpeta de **Frontend/evidencia01** y su contenido.
 - Acordamos trabajar siguiendo el contenido del material de estudio.
 ---
-> **Última actualización:** 12 de Mayo, 2026
+
+### Reunión - Miércoles 3 de Junio, 2026
+**Presentes:** Kevin, Fausto, Ignacio y Daniel
+**Ausentes:** Rodrigo
+**Novedades:**
+- Se revisó la devolución de la **Evidencia de Aprendizaje 2** en equipo y se hizo una puesta en común de los puntos a corregir.
+- Se trabajó sobre las correcciones de los **Casos de Uso** señaladas por las docentes (diagramas UML y flujos alternativos mal ubicados).
+- Se corrigieron **estilos duplicados** en los dashboards que estaban repetidos en el archivo `global.css`.
+- Se comenzó a planificar la incorporación de **Bootstrap** como requerimiento técnico de la Evidencia de Aprendizaje 3 (sistema de grid y componentes, diseño responsive).
+- Se dividieron nuevas tareas entre los integrantes para trabajar de forma más eficiente y en paralelo.
+---
+> **Última actualización:** 3 de Junio, 2026
