@@ -19,6 +19,7 @@ Detalle de la estrategia de ramificación para la integración del código.
 👉 **[Link al Documento de Sistema de Branching - Google Docs] https://docs.google.com/document/d/1xQ6Px9XzM7Xy7QtLhX6ymIYc9KoRBDs4p2v_EGU_j9Y/edit?usp=sharing**
 
 ## Historias de Usuario
+
 Documento de las Historias de Usuario.
 👉 **[Link al Documento de Sistema de Branching - Google Docs] https://docs.google.com/document/d/1K9Aem17q8CZXKs21ZaSQMwLfr-eedquDFA5fyxrRzR4/edit?tab=t.0**
 ---
