@@ -56,4 +56,16 @@ El equipo se reúne **todos los jueves a las 19:00 hs** de forma virtual por Dis
 - Se comenzó a planificar la incorporación de **Bootstrap** como requerimiento técnico de la Evidencia de Aprendizaje 3 (sistema de grid y componentes, diseño responsive).
 - Se dividieron nuevas tareas entre los integrantes para trabajar de forma más eficiente y en paralelo.
 ---
-> **Última actualización:** 3 de Junio, 2026
+
+### Reunión - Martes 25 de Agosto, 2026
+**Presentes:** Kevin, Fausto, Ignacio, Rodrigo y Daniel
+**Novedades:**
+* Se revisó nuevamente en equipo la devolución de la **Evidencia de Aprendizaje 3**, realizando una puesta en común de los puntos observados por las docentes.
+* En **Programación II**, se revisaron los puntos señalados para continuar trabajando en la siguiente etapa
+* Se comenzó a revisar la **Evidencia de Aprendizaje 4**, junto con sus requerimientos.
+* Se analizaron los nuevos requerimientos relacionados con el desarrollo en **Angular**, el sistema de ruteo, los formularios reactivos y el **Modelo Entidad-Relación (DER) y Modelo Relacional (MR)**.
+* Se dividieron las tareas y diferentes partes del código entre los integrantes para avanzar de manera paralela.
+* Se acordó realizar una **entrega interna del proyecto el jueves 27 de agosto de 2026**, con el objetivo de revisar entre todos los avances, detectar y corregir errores y dejar la mayor cantidad de trabajo terminado antes de la **entrega oficial del domingo**.
+---
+
+> **Última actualización:** 27 de Agosto, 2026
