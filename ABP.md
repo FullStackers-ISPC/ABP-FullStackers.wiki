@@ -21,5 +21,8 @@ Descripción y modelado de los casos de uso.
 Detalle de la estrategia de ramificación para la integración del código.
 👉 **[Link al Documento de Sistema de Branching - Google Docs] https://docs.google.com/document/d/1xQ6Px9XzM7Xy7QtLhX6ymIYc9KoRBDs4p2v_EGU_j9Y/edit?usp=sharing**
 
+## Modelo de Datos: Diagrama Entidad-Relación (DER) y Modelo Relacional (MR)
+👉 **[Link al Documento de Modelo de Datos: Diagrama Entidad-Relación (DER) y Modelo Relacional (MR) - Google Docs] https://docs.google.com/document/d/1k2gZx9g3h3SLCROYqyzAV-mwq89JnKBQt83NxHRw7DU/edit?usp=sharing**
+
 ---
 > **Nota para los docentes:** Estos documentos se mantendran en formato editable para registrar los avances durante el desarrollo del módulo.
