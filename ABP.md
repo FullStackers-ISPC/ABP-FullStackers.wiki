@@ -24,5 +24,8 @@ Detalle de la estrategia de ramificación para la integración del código.
 ## Modelo de Datos: Diagrama Entidad-Relación (DER) y Modelo Relacional (MR)
 👉 **[Link al Documento de Modelo de Datos: Diagrama Entidad-Relación (DER) y Modelo Relacional (MR) - Google Docs] https://docs.google.com/document/d/1k2gZx9g3h3SLCROYqyzAV-mwq89JnKBQt83NxHRw7DU/edit?usp=sharing**
 
+## Diagrama de Procesos de Negocio (BPMN)
+👉 **[Link al Documento de Diagrama BPMN - Google Docs] https://docs.google.com/document/d/1reDNpmfMDLmFkgjGm4bIMCfXfhCaGGyVbdebfPcHChQ/edit?usp=drivesdk**
+
 ---
 > **Nota para los docentes:** Estos documentos se mantendran en formato editable para registrar los avances durante el desarrollo del módulo.
