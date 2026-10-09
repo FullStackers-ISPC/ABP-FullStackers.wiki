@@ -27,5 +27,8 @@ Detalle de la estrategia de ramificación para la integración del código.
 ## Diagrama de Procesos de Negocio (BPMN)
 👉 **[Link al Documento de Diagrama BPMN - Google Docs] https://docs.google.com/document/d/1reDNpmfMDLmFkgjGm4bIMCfXfhCaGGyVbdebfPcHChQ/edit?usp=drivesdk**
 
+## Diagrama de Componentes y Secuencia (BPMN)
+👉 **[Link al Documento de Diagrama de Componentes y de Secuencia- Google Docs] https://docs.google.com/document/d/1siD44ErJf6NdTMs6ebplukMrMrMG6C7D7jrcHCg5PXg/edit?usp=sharing**
+
 ---
 > **Nota para los docentes:** Estos documentos se mantendran en formato editable para registrar los avances durante el desarrollo del módulo.
